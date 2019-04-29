@@ -1,13 +1,13 @@
 **The only things you should edit if you're not going to develop:**
 
-## **; Game**
+## **Game**
 
 Global $EXE_full_name = "WATclient-DX9.exe"
 
 Global $window_name = "Camille - WeAreTibia"
 
 
-## **; Alerts**
+## **Alerts**
 
 Global $alerts = True
 
@@ -18,7 +18,7 @@ Global $welcome = True
 Global $welcome_time = 300
 
 
-## **; Food**
+## **Food**
 
 Global $eatfood = True
 
@@ -27,7 +27,7 @@ Global $food_time = 30
 Global $food = "Meat"
 
 
-**## ; Runemaker**
+**## Runemaker**
 
 Global $runemaker = True
 
