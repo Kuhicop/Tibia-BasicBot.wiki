@@ -5,7 +5,7 @@
 Global $EXE_full_name = "WATclient-DX9.exe"
 
 Global $window_name = "Camille - WeAreTibia"
-
+ 
 
 ## **Alerts**
 
