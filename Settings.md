@@ -1,7 +1,5 @@
 **The only things you should edit if you're not going to develop:**
 
-# **; SETTINGS:**
-
 ## **; Game**
 
 Global $EXE_full_name = "WATclient-DX9.exe"
